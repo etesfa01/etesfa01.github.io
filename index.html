@@ -3,19 +3,39 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Eden Tesfai | Data Science & AI Portfolio</title>
+
+    <meta
+      name="description"
+      content="Eden Tesfai's professional portfolio showcasing data analytics,
+      business intelligence, automation, machine learning, and technology development."
+    />
+
+    <meta
+      name="keywords"
+      content="Eden Tesfai, Data Analytics, SQL, Python, Power BI,
+      Business Intelligence, Automation, Machine Learning, Healthcare Technology"
+    />
+
+    <meta name="author" content="Eden Tesfai" />
+
+    <title>Eden Tesfai | Data Analytics, BI & Automation</title>
+
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="mediaqueries.css" />
   </head>
 
   <body>
-    <!-- NAVBAR -->
+
+    <!-- ==================== NAVBAR ==================== -->
+
     <nav id="desktop-nav">
       <div class="logo">Eden Tesfai</div>
+
       <div>
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
           <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -24,342 +44,1545 @@
 
     <nav id="hamburger-nav">
       <div class="logo">Eden Tesfai</div>
+
       <div class="hamburger-menu">
         <div class="hamburger-icon" onclick="togglerMenu()">
-          <span></span><span></span><span></span>
+          <span></span>
+          <span></span>
+          <span></span>
         </div>
+
         <div class="menu-links">
-          <li><a href="#about" onclick="togglerMenu()">About</a></li>
-          <li><a href="#experience" onclick="togglerMenu()">Experience</a></li>
-          <li><a href="#projects" onclick="togglerMenu()">Projects</a></li>
-          <li><a href="#contact" onclick="togglerMenu()">Contact</a></li>
+          <li>
+            <a href="#about" onclick="togglerMenu()">About</a>
+          </li>
+          <li>
+            <a href="#experience" onclick="togglerMenu()">Experience</a>
+          </li>
+          <li>
+            <a href="#skills" onclick="togglerMenu()">Skills</a>
+          </li>
+          <li>
+            <a href="#projects" onclick="togglerMenu()">Projects</a>
+          </li>
+          <li>
+            <a href="#contact" onclick="togglerMenu()">Contact</a>
+          </li>
         </div>
       </div>
     </nav>
 
-    <!-- HERO -->
+
+    <!-- ==================== HERO ==================== -->
+
     <section id="profile">
+
       <div class="section__pic-container">
-        <img src="./assets/profile-pic2.png" alt="Eden Profile Picture" />
+        <img
+          src="./assets/profile-pic2.png"
+          alt="Eden Tesfai Profile Picture"
+        />
       </div>
+
       <div class="section__text">
+
         <p class="section__text__pl">Hello, I'm</p>
+
         <h1 class="title">Eden Tesfai</h1>
+
         <p class="section__text__p2">
-          Data Analyst & Machine Learning Developer
+          Data Analytics | Business Intelligence | Automation
         </p>
+
         <p class="section__text__p3">
-          Transforming data into insight, and insight into intelligent systems.
+          Turning data into actionable insights, automating complex
+          workflows, and building intelligent technology solutions.
         </p>
+
         <br />
+
         <div class="btn-container">
+
           <button
             class="btn btn-color-2"
             onclick="window.open('./assets/EdenTesfai_Resume.pdf')"
           >
             Download CV
           </button>
-          <button class="btn btn-color-1" onclick="location.href='#contact'">
-            Contact Info
+
+          <button
+            class="btn btn-color-1"
+            onclick="location.href='#projects'"
+          >
+            View Projects
           </button>
+
         </div>
+
         <div id="socials-container">
+
           <img
             src="./assets/linkedin.png"
             alt="My LinkedIn Profile"
             class="icon"
             onclick="location.href='https://linkedin.com/in/eden-t-56b8a2334'"
           />
+
           <img
             src="./assets/github.png"
             alt="My GitHub Profile"
             class="icon"
             onclick="location.href='https://github.com/etesfa01'"
           />
+
         </div>
       </div>
     </section>
 
-    <!-- ABOUT -->
-    <section id="about">
+
+    <!-- ==================== ABOUT ==================== -->
+
+    <section id="about" style="height: auto; min-height: fit-content;">
+
       <p class="section__text__p1">Get to Know More</p>
+
       <h1 class="title">About Me</h1>
+
       <br />
+
       <div class="section-container">
+
         <div class="section__pic-container">
           <img
             src="./assets/about-pic.png"
-            alt="about photo"
+            alt="About Eden Tesfai"
             class="about-pic"
           />
         </div>
+
         <div class="about-details-container">
+
           <div class="about-containers">
+
             <div class="details-container">
+
               <img
                 src="./assets/experience.png"
                 alt="Experience"
                 class="icon"
               />
-              <h3>Experience</h3>
-              <p>1+ years | Data Analytics & AI Projects</p>
-            </div>
-            <div class="details-container">
-              <img src="./assets/education.png" alt="Education" class="icon" />
-              <h3>Education</h3>
+
+              <h3>Professional Experience</h3>
+
               <p>
-                Adv. Diploma – Computer Programming & Analysis (Humber)<br />
-                BSc – Kinesiology & Health Science
+                Data Analytics<br />
+                Business Systems<br />
+                Digital Health Technology
               </p>
+
             </div>
+
+            <div class="details-container">
+
+              <img
+                src="./assets/education.png"
+                alt="Education"
+                class="icon"
+              />
+
+              <h3>Education</h3>
+
+              <p>
+                Advanced Diploma – Computer Programming & Analysis<br />
+                B.Sc. – Kinesiology<br />
+                Advanced Diploma – Orthotics/Prosthetics Technician
+              </p>
+
+            </div>
+
           </div>
+
           <div class="text-container">
+
             <p>
-              I’m a data analyst and developer with a background in kinesiology,
-              computer programming, and applied machine learning. I’m passionate
-              about leveraging data science to understand human performance and
-              build intelligent systems - from predictive analytics to adaptive
-              prosthetic technologies.
+              I'm a Toronto-based analytics and technology professional
+              with a multidisciplinary background in computer programming,
+              kinesiology, and clinical healthcare. I enjoy connecting
+              data, business processes, and technology to solve
+              practical problems.
             </p>
+
             <br />
+
             <p>
-              My recent work bridges biomechanics and AI, including an
-              <b>AI-Powered Gait Irregularity Detection</b> model based on
-              PhysioNet data and a healthcare analytics dashboard built with
-              Power BI and SQL. I enjoy combining analytical rigor with creative
-              problem-solving to transform complex data into actionable insight.
+              During my Front-End Store Operations Analyst internship
+              at <b>The Home Depot Canada headquarters</b>, I analyzed
+              nearly <b>100,000 ServiceNow support tickets</b> using SQL,
+              Google BigQuery, and Excel. My work focused on identifying
+              recurring system issues, data-quality concerns, and
+              opportunities to improve operational workflows.
             </p>
+
+            <br />
+
+            <p>
+              At <b>Maple</b>, I support patients and healthcare providers
+              in a digital health environment, building on my previous
+              clinical experience at Kelowna General Hospital.
+              These experiences have strengthened my understanding
+              of how technology, data quality, and business processes
+              influence the delivery of services.
+            </p>
+
+            <br />
+
+            <p>
+              My technical portfolio spans relational database design,
+              business intelligence, predictive modeling, simulation,
+              data processing, and application development.
+              My recent <b>Clinic Operations Analytics</b> project
+              integrates Python, MySQL, and Power BI to investigate
+              appointment attendance, scheduling patterns, and
+              financial performance.
+            </p>
+
+            <br />
+
+            <p>
+              I'm interested in opportunities across data analytics,
+              business intelligence, automation, and systems development.
+              My long-term focus is on building intelligent solutions
+              that combine data, artificial intelligence, and process
+              automation to improve operational efficiency and solve
+              real-world problems.
+            </p>
+
           </div>
         </div>
       </div>
-      <img
-        src="./assets/arrow.png"
-        class="icon arrow"
-        onclick="location.href='#experience'"
-      />
+
     </section>
+
     <br /><br />
 
-    <!-- EXPERIENCE -->
-    <section id="experience">
-      <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Technical Skills & Experience</h1>
+
+    <!-- ==================== PROFESSIONAL EXPERIENCE ==================== -->
+
+    <section id="experience" style="height: auto; min-height: fit-content;">
+
+      <p class="section__text__p1">My Professional Journey</p>
+
+      <h1 class="title">Professional Experience</h1>
+
       <div class="experience-details-container">
+
+
+        <!-- MAPLE -->
+
         <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">Data Science & Analytics</h2>
-            <div class="article-container">
-              <article><h3>Python (pandas, NumPy, scikit-learn)</h3></article>
-              <article><h3>SQL (MySQL, PostgreSQL)</h3></article>
-              <article><h3>Power BI & Tableau</h3></article>
-              <article>
-                <h3>Statistical Analysis & Hypothesis Testing</h3>
-              </article>
-              <article><h3>Data Cleaning & Feature Engineering</h3></article>
-              <article>
-                <h3>Machine Learning Models (Regression, Classification)</h3>
-              </article>
-              <article><h3>Model Evaluation & Cross-Validation</h3></article>
-              <article><h3>Git, Jupyter, Streamlit</h3></article>
-            </div>
-          </div>
 
           <div class="details-container">
-            <h2 class="experience-sub-title">Programming & Development</h2>
-            <div class="article-container">
-              <article><h3>Java (OOP, GUI, Spring Boot)</h3></article>
-              <article><h3>HTML / CSS / JavaScript / React</h3></article>
-              <article><h3>API Integration & RESTful Services</h3></article>
-              <article><h3>Data Visualization & Dashboards</h3></article>
-              <article><h3>Automation Scripts & ETL Pipelines</h3></article>
-            </div>
+
+            <h2 class="experience-sub-title">
+              Maple
+            </h2>
+
+            <h3>Patient & Provider Support – Digital Health</h3>
+
+            <p>November 2026 – Present | Canada</p>
+
+            <br />
+
+            <ul class="project-features">
+
+              <li>
+                Support patients and healthcare providers with
+                inquiries and digital healthcare workflows.
+              </li>
+
+              <li>
+                Investigate platform and service issues, communicate
+                solutions, and escalate concerns when appropriate.
+              </li>
+
+              <li>
+                Handle confidential healthcare information and
+                support accurate documentation.
+              </li>
+
+              <li>
+                Develop practical knowledge of virtual healthcare
+                operations and digital health systems.
+              </li>
+
+            </ul>
+
           </div>
+
         </div>
+
+
+        <!-- HOME DEPOT HQ -->
+
+        <div class="about-containers">
+
+          <div class="details-container">
+
+            <h2 class="experience-sub-title">
+              The Home Depot Canada – Headquarters
+            </h2>
+
+            <h3>Front-End Store Operations Analyst Intern</h3>
+
+            <p>May 2026 – September 2026 | Toronto, Ontario</p>
+
+            <br />
+
+            <ul class="project-features">
+
+              <li>
+                Analyzed nearly <b>100,000 ServiceNow support tickets</b>
+                using SQL, Google BigQuery, and Excel to identify
+                recurring system issues, operational trends, and
+                data-quality concerns.
+              </li>
+
+              <li>
+                Identified that approximately <b>55%</b> of Customer Order
+                Management tickets categorized as training-related
+                were process-driven, informing recommendations for
+                clearer workflows and user guidance.
+              </li>
+
+              <li>
+                Investigated data-quality issues involving pricing
+                discrepancies, missing vendor information, and
+                incorrect product statuses.
+              </li>
+
+              <li>
+                Used Pendo to evaluate adoption of system functionality
+                and identify opportunities for improved user support.
+              </li>
+
+              <li>
+                Documented requirements and tracked follow-up
+                activities using Jira.
+              </li>
+
+              <li>
+                Presented analytical findings and recommendations
+                to product, help desk, and operations teams.
+              </li>
+
+            </ul>
+
+            <br />
+
+            <p>
+              <b>Tools:</b>
+              SQL | Google BigQuery | ServiceNow | Excel | Pendo | Jira
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- HOME DEPOT STORE -->
+
+        <div class="about-containers">
+
+          <div class="details-container">
+
+            <h2 class="experience-sub-title">
+              The Home Depot Canada
+            </h2>
+
+            <h3>Service Desk Coach / Customer Service Associate</h3>
+
+            <p>May 2024 – December 2026 | Toronto, Ontario</p>
+
+            <br />
+
+            <ul class="project-features">
+
+              <li>
+                Supported more than <b>50 associate inquiries weekly</b>
+                involving order management, business systems, and
+                operational procedures.
+              </li>
+
+              <li>
+                Served as a Customer Order Management (COM) Super User,
+                investigating complex order issues and supporting
+                associates with system functionality.
+              </li>
+
+              <li>
+                Troubleshot point-of-sale and order management issues
+                and escalated technical problems when required.
+              </li>
+
+              <li>
+                Trained and coached associates on business systems,
+                operational procedures, and customer communication.
+              </li>
+
+              <li>
+                Identified recurring support challenges and communicated
+                opportunities for process improvement.
+              </li>
+
+            </ul>
+
+          </div>
+
+        </div>
+
+
+        <!-- KELOWNA GENERAL HOSPITAL -->
+
+        <div class="about-containers">
+
+          <div class="details-container">
+
+            <h2 class="experience-sub-title">
+              Kelowna General Hospital
+            </h2>
+
+            <h3>Prosthetic Technician</h3>
+
+            <p>April 2023 – December 2023 | Kelowna, British Columbia</p>
+
+            <br />
+
+            <ul class="project-features">
+
+              <li>
+                Fabricated and repaired prosthetic and orthotic
+                devices to support patient mobility and rehabilitation.
+              </li>
+
+              <li>
+                Maintained confidential patient information and
+                clinical documentation using Meditech Electronic
+                Health Records (EHR).
+              </li>
+
+              <li>
+                Reviewed patient and prosthetic device information
+                to support clinical review and accurate documentation.
+              </li>
+
+              <li>
+                Collaborated with healthcare professionals to
+                support patient care and clinical workflows.
+              </li>
+
+            </ul>
+
+            <br />
+
+            <p>
+              <b>Tools:</b> Meditech EHR | Clinical Documentation
+            </p>
+
+          </div>
+
+        </div>
+
       </div>
-      <img
-        src="./assets/arrow.png"
-        class="icon arrow"
-        onclick="location.href='#projects'"
-      />
+
     </section>
 
-    <!-- PROJECTS -->
-    <section id="projects">
-      <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
+    <br /><br />
+
+
+    <!-- ==================== TECHNICAL SKILLS ==================== -->
+
+    <section id="skills" style="height: auto; min-height: fit-content;">
+
+      <p class="section__text__p1">Explore My</p>
+
+      <h1 class="title">Technical Skills</h1>
 
       <div class="experience-details-container">
+
         <div class="about-containers">
-          <!-- PROJECT 1 -->
-          <div class="details-container color-container">
+
+
+          <!-- DATA ANALYTICS -->
+
+          <div class="details-container">
+
+            <h2 class="experience-sub-title">
+              Data Analytics & Business Intelligence
+            </h2>
+
             <div class="article-container">
-              <img src="./assets/project-1.png" alt="AI-Powered Gait Irregularity Detection" class="project-img" />
+
+              <article><h3>Advanced SQL</h3></article>
+
+              <article><h3>Power BI & DAX</h3></article>
+
+              <article><h3>Google BigQuery</h3></article>
+
+              <article><h3>Microsoft Excel</h3></article>
+
+              <article><h3>Tableau</h3></article>
+
+              <article><h3>Data Cleaning & Validation</h3></article>
+
+              <article><h3>KPI Reporting</h3></article>
+
+              <article><h3>Statistical Analysis</h3></article>
+
             </div>
-            <h2 class="experience-sub-title project-title">AI-Powered Gait Irregularity Detection</h2>
-            <p>
-              Machine learning pipeline analyzing <b>PhysioNet force-plate gait data</b> to detect mobility impairments 
-              through biomechanical pattern recognition.
-            </p><br>
-            <ul class="project-features">
-              <li>Built an <b>end-to-end ML pipeline</b> using scikit-learn for feature extraction, normalization, and cross-validation.</li>
-              <li>Engineered biomechanical features such as <b>peak force, variability,</b> and <b>left–right symmetry indices</b>.</li>
-              <li>Applied <b>classification models</b> to distinguish healthy vs. impaired gait cycles with stratified sampling.</li>
-              <li>Visualized gait cycle averages and confusion matrices using <b>Matplotlib</b> for interpretability.</li>
-              <li>Explored extensions with <b>1D CNN</b> and <b>LSTM</b> architectures to capture temporal gait dynamics.</li>
-            </ul><br>
-            <p><b>Tech:</b> Python | scikit-learn | NumPy | Pandas | Matplotlib</p>
-            <div class="btn-container">
-              <button class="btn btn-color-2 project-btn"
-                      onclick="location.href='https://github.com/etesfa01/gait-irregularity-detection'">
-                GitHub
-              </button>
-              <button class="btn btn-color-2 project-btn"
-                      onclick="location.href='https://github.com/etesfa01/gait-irregularity-detection/blob/main/gait_irregularity_detection.ipynb'">
-                Report
-              </button>
-            </div>
+
           </div>
 
 
-          <!-- PROJECT 2 -->
-          <div class="details-container color-container">
+          <!-- DATABASES -->
+
+          <div class="details-container">
+
+            <h2 class="experience-sub-title">
+              Databases & Data Engineering
+            </h2>
+
             <div class="article-container">
+
+              <article><h3>MySQL</h3></article>
+
+              <article><h3>Oracle SQL & PL/SQL</h3></article>
+
+              <article><h3>PostgreSQL</h3></article>
+
+              <article><h3>MongoDB</h3></article>
+
+              <article><h3>Relational Database Design</h3></article>
+
+              <article><h3>Data Warehousing</h3></article>
+
+              <article><h3>ETL Workflows</h3></article>
+
+              <article><h3>Apache Spark & Hadoop</h3></article>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <div class="about-containers">
+
+
+          <!-- AUTOMATION -->
+
+          <div class="details-container">
+
+            <h2 class="experience-sub-title">
+              Automation & Software Development
+            </h2>
+
+            <div class="article-container">
+
+              <article><h3>Python</h3></article>
+
+              <article><h3>Automation Scripting</h3></article>
+
+              <article><h3>REST API Integration</h3></article>
+
+              <article><h3>Data Processing Workflows</h3></article>
+
+              <article><h3>Java & OOP</h3></article>
+
+              <article><h3>JavaScript & React</h3></article>
+
+              <article><h3>Django & Next.js</h3></article>
+
+              <article><h3>Git & Linux</h3></article>
+
+            </div>
+
+          </div>
+
+
+          <!-- AI -->
+
+          <div class="details-container">
+
+            <h2 class="experience-sub-title">
+              Artificial Intelligence & Machine Learning
+            </h2>
+
+            <div class="article-container">
+
+              <article><h3>scikit-learn</h3></article>
+
+              <article><h3>TensorFlow & Keras</h3></article>
+
+              <article><h3>PyTorch</h3></article>
+
+              <article><h3>Pandas & NumPy</h3></article>
+
+              <article><h3>Predictive Modeling</h3></article>
+
+              <article><h3>Feature Engineering</h3></article>
+
+              <article><h3>Model Evaluation</h3></article>
+
+              <article><h3>Simulation – SimPy</h3></article>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <div class="about-containers">
+
+
+          <!-- BUSINESS SYSTEMS -->
+
+          <div class="details-container">
+
+            <h2 class="experience-sub-title">
+              Business & Enterprise Systems
+            </h2>
+
+            <div class="article-container">
+
+              <article><h3>ServiceNow</h3></article>
+
+              <article><h3>Jira</h3></article>
+
+              <article><h3>Pendo</h3></article>
+
+              <article><h3>Meditech EHR</h3></article>
+
+              <article><h3>Process Improvement</h3></article>
+
+              <article><h3>Application Support</h3></article>
+
+              <article><h3>Requirements Documentation</h3></article>
+
+              <article><h3>Data Quality Analysis</h3></article>
+
+            </div>
+
+          </div>
+
+
+          <!-- CLOUD AND MATHEMATICS -->
+
+          <div class="details-container">
+
+            <h2 class="experience-sub-title">
+              Cloud Computing & Mathematics
+            </h2>
+
+            <div class="article-container">
+
+              <article><h3>Amazon Web Services (AWS)</h3></article>
+
+              <article><h3>Microsoft Azure</h3></article>
+
+              <article><h3>Cloud Infrastructure</h3></article>
+
+              <article><h3>Statistics & Probability</h3></article>
+
+              <article><h3>Linear Algebra</h3></article>
+
+              <article><h3>Calculus</h3></article>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <br /><br />
+
+
+    <!-- ==================== PROJECTS ==================== -->
+
+    <section id="projects" style="height: auto; min-height: fit-content;">
+
+      <p class="section__text__p1">Explore My Work</p>
+
+      <h1 class="title">Featured Projects</h1>
+
+      <div class="experience-details-container">
+
+        <div class="about-containers">
+
+
+          <!-- PROJECT 1: CLINIC OPERATIONS ANALYTICS -->
+
+          <div class="details-container color-container">
+
+            <div class="article-container">
+
               <img
-                src="./assets/project-2.png"
-                alt="Synexa Dashboard"
+                src="./assets/project-3.png"
+                alt="Clinic Operations Analytics Power BI Dashboard"
                 class="project-img"
               />
+
             </div>
+
             <h2 class="experience-sub-title project-title">
-              Synexa - Healthcare Appointment Management Dashboard
+              Clinic Operations Analytics
             </h2>
+
             <p>
-              A full-stack healthcare management system that streamlines clinic
-              workflows by enabling real-time appointment scheduling,
-              cancellation tracking, and doctor availability visualization. The
-              admin dashboard provides automated metrics for active, pending,
-              and cancelled appointments, improving clinic decision-making and
-              operational transparency.
-            </p> <br>
-            <ul class="project-features">
-              <li>
-                Built with <b>Next.js</b> and <b>Tailwind CSS</b> for a
-                modern, responsive UI
-              </li>
-              <li>
-                Integrated <b>MongoDB</b> for secure data storage and dynamic
-                status updates
-              </li>
-              <li>
-                Designed API endpoints for patient, doctor, and appointment
-                management
-              </li>
-              <li>
-                Implemented session control and form validation with
-                <b>NextAuth</b> and <b>React Hook Form</b>
-              </li>
-              <li>
-                Supports analytics-ready exports for data visualization in
-                Power BI
-              </li>
-            </ul> <br>
-            <p>
-              <b>Tech:</b> Next.js | Tailwind CSS | MongoDB | NextAuth | React
-              Hook Form
+              An end-to-end healthcare operations analytics project
+              integrating Python, MySQL, and Power BI to investigate
+              appointment attendance, scheduling patterns, clinic
+              performance, and financial metrics.
             </p>
+
+            <br />
+
+            <ul class="project-features">
+
+              <li>
+                Designed a six-table relational database containing
+                <b>9,397 synthetic records</b> across clinics, providers,
+                patients, appointments, payments, and status history.
+              </li>
+
+              <li>
+                Generated and validated synthetic healthcare data
+                using Python, Pandas, and Faker.
+              </li>
+
+              <li>
+                Analyzed <b>2,000 appointments across 10 clinics</b>
+                using CTEs, window functions, conditional aggregation,
+                and temporal analysis.
+              </li>
+
+              <li>
+                Developed a three-page interactive Power BI dashboard
+                covering clinic performance, scheduling and attendance,
+                and financial performance.
+              </li>
+
+              <li>
+                Identified a <b>12.86% no-show rate</b> among appointments
+                booked 15–30 days in advance.
+              </li>
+
+              <li>
+                Found that <b>63.71% of cancellations</b> occurred at
+                least eight days before appointments.
+              </li>
+
+              <li>
+                Analyzed $252,510 in recorded synthetic payment value,
+                including $228,060 in paid amounts.
+              </li>
+
+              <li>
+                Published SQL scripts, Python scripts, datasets,
+                KPI definitions, documentation, and Power BI reports.
+              </li>
+
+            </ul>
+
+            <br />
+
+            <p>
+              <b>Tech:</b>
+              MySQL | SQL | Python | Pandas | Faker | Power BI | DAX
+            </p>
+
+            <br />
+
+            <p>
+              <small>
+                All healthcare records are synthetic and were generated
+                for educational and analytical purposes.
+              </small>
+            </p>
+
             <div class="btn-container">
+
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/etesfa01/clinic-operations-sql-analytics'"
+              >
+                GitHub
+              </button>
+
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/etesfa01/clinic-operations-sql-analytics/blob/main/powerbi/Clinic_Operations_Analytics.pdf'"
+              >
+                Dashboard
+              </button>
+
+            </div>
+
+          </div>
+
+
+          <!-- PROJECT 2: GAIT IRREGULARITY DETECTION -->
+
+          <div class="details-container color-container">
+
+            <div class="article-container">
+
+              <img
+                src="./assets/project-1.png"
+                alt="AI-Powered Gait Irregularity Detection"
+                class="project-img"
+              />
+
+            </div>
+
+            <h2 class="experience-sub-title project-title">
+              AI-Powered Gait Irregularity Detection
+            </h2>
+
+            <p>
+              A machine learning pipeline analyzing PhysioNet
+              force-plate gait data to investigate mobility impairments
+              through biomechanical pattern recognition.
+            </p>
+
+            <br />
+
+            <ul class="project-features">
+
+              <li>
+                Built an end-to-end machine learning pipeline using
+                scikit-learn for feature extraction, normalization,
+                and cross-validation.
+              </li>
+
+              <li>
+                Engineered biomechanical features such as peak force,
+                variability, and left-right symmetry indices.
+              </li>
+
+              <li>
+                Applied classification models to distinguish healthy
+                and impaired gait cycles using stratified sampling.
+              </li>
+
+              <li>
+                Visualized gait cycle averages and confusion matrices
+                using Matplotlib.
+              </li>
+
+              <li>
+                Explored potential extensions using 1D CNN and LSTM
+                architectures to capture temporal gait dynamics.
+              </li>
+
+            </ul>
+
+            <br />
+
+            <p>
+              <b>Tech:</b>
+              Python | scikit-learn | NumPy | Pandas | Matplotlib
+            </p>
+
+            <div class="btn-container">
+
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/etesfa01/gait-irregularity-detection'"
+              >
+                GitHub
+              </button>
+
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/etesfa01/gait-irregularity-detection/blob/main/gait_irregularity_detection.ipynb'"
+              >
+                Report
+              </button>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <div class="about-containers">
+
+
+          <!-- PROJECT 3: SYNEXA -->
+
+          <div class="details-container color-container">
+
+            <div class="article-container">
+
+              <img
+                src="./assets/project-2.png"
+                alt="Synexa Healthcare Appointment Management Dashboard"
+                class="project-img"
+              />
+
+            </div>
+
+            <h2 class="experience-sub-title project-title">
+              Synexa – Healthcare Appointment Management Dashboard
+            </h2>
+
+            <p>
+              A full-stack healthcare management system designed
+              to streamline clinic workflows through appointment
+              scheduling, cancellation tracking, and provider
+              availability visualization.
+            </p>
+
+            <br />
+
+            <ul class="project-features">
+
+              <li>
+                Built with Next.js and Tailwind CSS for a responsive
+                user interface.
+              </li>
+
+              <li>
+                Integrated MongoDB for data storage and dynamic
+                appointment status updates.
+              </li>
+
+              <li>
+                Designed API endpoints for patient, doctor,
+                and appointment management.
+              </li>
+
+              <li>
+                Implemented session control and form validation
+                using NextAuth and React Hook Form.
+              </li>
+
+              <li>
+                Developed dashboard metrics for active, pending,
+                and cancelled appointments.
+              </li>
+
+              <li>
+                Supported analytics-ready data exports for
+                visualization in Power BI.
+              </li>
+
+            </ul>
+
+            <br />
+
+            <p>
+              <b>Tech:</b>
+              Next.js | Tailwind CSS | MongoDB | NextAuth | REST APIs
+            </p>
+
+            <div class="btn-container">
+
               <button
                 class="btn btn-color-2 project-btn"
                 onclick="location.href='https://github.com/etesfa01/synexa_dashboard'"
               >
                 GitHub
               </button>
+
               <button
                 class="btn btn-color-2 project-btn"
                 onclick="location.href='https://cpan-212-project.vercel.app'"
               >
                 Live Demo
               </button>
+
             </div>
+
           </div>
 
-          <!-- PROJECT 3 -->
+
+          <!-- PROJECT 4: IOMT -->
+
           <div class="details-container color-container">
+
             <div class="article-container">
-              <img src="./assets/project-3.png" alt="IoMT Device Simulator" class="project-img" />
+
+              <img
+                src="./assets/project-4.png"
+                alt="IoMT Device Simulator and Real-Time Health Dashboard"
+                class="project-img"
+              />
+
             </div>
-            <h2 class="experience-sub-title project-title">IoMT Device Simulator - Real-Time Health Data Stream</h2>
+
+            <h2 class="experience-sub-title project-title">
+              IoMT Device Simulator – Real-Time Health Data Stream
+            </h2>
+
             <p>
-              A Python-based simulator that generates and transmits real-time health sensor data - including heart rate, temperature, and oxygen saturation - to mimic Internet of Medical Things (IoMT) device behavior. 
-              The project enables data analytics and visualization pipelines for healthcare monitoring and anomaly detection.
-            </p><br>
+              A Python-based simulator that automatically generates
+              and transmits simulated health sensor data, including
+              heart rate, temperature, and oxygen saturation, to
+              demonstrate Internet of Medical Things (IoMT) workflows.
+            </p>
+
+            <br />
+
             <ul class="project-features">
-              <li>Simulates multiple patient wearable devices streaming live data via HTTP and TCP sockets</li>
-              <li>Designed analytics dashboard with <b>Streamlit</b> to visualize time-series health metrics</li>
-              <li>Integrated alert system for threshold breaches and real-time event logging</li>
-              <li>Prepared data for ML-based classification and predictive health analytics</li>
-            </ul><br>
-            <p><b>Tech:</b> Python | Streamlit | SQLite | Pandas | Matplotlib</p>
+
+              <li>
+                Automated the generation of simulated wearable
+                device health data.
+              </li>
+
+              <li>
+                Implemented data transmission using HTTP and TCP
+                socket communication.
+              </li>
+
+              <li>
+                Developed a Streamlit dashboard to visualize
+                time-series health metrics.
+              </li>
+
+              <li>
+                Integrated threshold-based alerts and real-time
+                event logging.
+              </li>
+
+              <li>
+                Demonstrated automated data collection, monitoring,
+                and client-server integration.
+              </li>
+
+            </ul>
+
+            <br />
+
+            <p>
+              <b>Tech:</b>
+              Python | HTTP/TCP | Streamlit | SQLite | Pandas
+            </p>
+
             <div class="btn-container">
-              <button class="btn btn-color-2 project-btn"
-                      onclick="location.href='https://github.com/etesfa01/iomt-device-simulator'">
+
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/etesfa01/iomt-device-simulator'"
+              >
                 GitHub
               </button>
+
             </div>
+
           </div>
 
-      <img
-        src="./assets/arrow.png"
-        class="icon arrow"
-        onclick="location.href='#contact'"
-      />
+        </div>
+
+      </div>
+
+
+      <!-- ==================== ADDITIONAL PROJECTS ==================== -->
+
+      <br /><br />
+
+      <p class="section__text__p1">More of My Work</p>
+
+      <h1 class="title">Additional Projects</h1>
+
+      <div class="experience-details-container">
+
+        <div class="about-containers">
+
+
+          <!-- PROJECT 5: CAPSTONE -->
+
+          <div class="details-container color-container">
+
+            <h2 class="experience-sub-title project-title">
+              Clinic Appointment Optimizer
+            </h2>
+
+            <p>
+              Capstone Project | Predictive Analytics & Simulation
+            </p>
+
+            <br />
+
+            <p>
+              A healthcare scheduling optimization application
+              combining machine learning, discrete-event simulation,
+              and interactive reporting to investigate appointment
+              no-shows and overbooking strategies.
+            </p>
+
+            <br />
+
+            <ul class="project-features">
+
+              <li>
+                Cleaned and analyzed over <b>110,000 appointment
+                records</b> to investigate attendance patterns.
+              </li>
+
+              <li>
+                Compared Decision Tree, Random Forest, and
+                Gradient Boosting classification models.
+              </li>
+
+              <li>
+                Evaluated predictive performance using precision,
+                recall, F1-score, and cross-validation.
+              </li>
+
+              <li>
+                Developed a SimPy simulation to evaluate
+                5%, 10%, and 15% overbooking scenarios.
+              </li>
+
+              <li>
+                Integrated predictive modeling and simulation
+                into a React and Django application.
+              </li>
+
+              <li>
+                Examined operational metrics such as patient wait
+                times, provider utilization, and appointment overflow.
+              </li>
+
+            </ul>
+
+            <br />
+
+            <p>
+              <b>Tech:</b>
+              Python | scikit-learn | Pandas | SimPy | React | Django
+            </p>
+
+          </div>
+
+
+          <!-- PROJECT 6: BANK FRAUD ANALYTICS -->
+
+          <div class="details-container color-container">
+
+            <h2 class="experience-sub-title project-title">
+              Bank Transaction Fraud Analytics
+            </h2>
+
+            <p>
+              Academic Project | Big Data Engineering & Analytics
+            </p>
+
+            <br />
+
+            <p>
+              A distributed data processing project designed to
+              investigate fraudulent banking transactions using
+              the Apache Hadoop ecosystem.
+            </p>
+
+            <br />
+
+            <ul class="project-features">
+
+              <li>
+                Ingested transaction datasets into the Hadoop
+                Distributed File System (HDFS).
+              </li>
+
+              <li>
+                Transformed and prepared transaction data
+                using Apache Pig.
+              </li>
+
+              <li>
+                Created external Hive tables for structured
+                analytical queries.
+              </li>
+
+              <li>
+                Used Apache Spark to investigate fraud patterns
+                across transaction types, amounts, and locations.
+              </li>
+
+              <li>
+                Demonstrated distributed data processing,
+                transformation, and analytical reporting.
+              </li>
+
+            </ul>
+
+            <br />
+
+            <p>
+              <b>Tech:</b>
+              Hadoop | HDFS | Apache Pig | Hive | Spark | SQL
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="about-containers">
+
+
+          <!-- PROJECT 7: PROFESSIONAL ANALYTICS -->
+
+          <div class="details-container color-container">
+
+            <h2 class="experience-sub-title project-title">
+              Support Ticket Analysis & Operational Improvement
+            </h2>
+
+            <p>
+              Professional Project | The Home Depot Canada
+            </p>
+
+            <br />
+
+            <p>
+              An enterprise operational analytics initiative focused
+              on understanding recurring application support issues,
+              identifying process gaps, and improving support workflows.
+            </p>
+
+            <br />
+
+            <ul class="project-features">
+
+              <li>
+                Analyzed nearly <b>100,000 ServiceNow support tickets</b>
+                using Google BigQuery, SQL, and Excel.
+              </li>
+
+              <li>
+                Investigated recurring Customer Order Management
+                issues and categorized operational challenges.
+              </li>
+
+              <li>
+                Identified data-quality concerns and opportunities
+                to improve system guidance.
+              </li>
+
+              <li>
+                Evaluated application feature adoption using Pendo.
+              </li>
+
+              <li>
+                Communicated findings and process improvement
+                recommendations to cross-functional stakeholders.
+              </li>
+
+            </ul>
+
+            <br />
+
+            <p>
+              <b>Tech:</b>
+              SQL | BigQuery | Excel | ServiceNow | Pendo | Jira
+            </p>
+
+            <br />
+
+            <p>
+              <small>
+                Professional project. Internal company data and
+                proprietary materials are not publicly available.
+              </small>
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
     </section>
 
-    <!-- CONTACT -->
-    <section id="contact">
+    <br /><br />
+
+
+    <!-- ==================== EDUCATION ==================== -->
+
+    <section id="education" style="height: auto; min-height: fit-content;">
+
+      <p class="section__text__p1">Academic Background</p>
+
+      <h1 class="title">Education</h1>
+
+      <div class="experience-details-container">
+
+        <div class="about-containers">
+
+
+          <!-- HUMBER -->
+
+          <div class="details-container">
+
+            <img
+              src="./assets/education.png"
+              alt="Education"
+              class="icon"
+            />
+
+            <h2 class="experience-sub-title">Humber College</h2>
+
+            <h3>
+              Advanced Diploma – Computer Programming & Analysis
+            </h3>
+
+            <br />
+
+            <p>January 2024 – August 2026</p>
+
+            <p><b>Overall Average: 90.1%</b></p>
+
+            <br />
+
+            <p>
+              Database Design, Artificial Intelligence, Machine Learning,
+              Business Intelligence, Big Data, Cloud Computing,
+              Database Security, and Application Development.
+            </p>
+
+          </div>
+
+
+          <!-- GEORGE BROWN -->
+
+          <div class="details-container">
+
+            <img
+              src="./assets/education.png"
+              alt="Education"
+              class="icon"
+            />
+
+            <h2 class="experience-sub-title">George Brown College</h2>
+
+            <h3>
+              Advanced Diploma – Orthotics/Prosthetics Technician
+            </h3>
+
+            <br />
+
+            <p>September 2021 – June 2023</p>
+
+            <br />
+
+            <p>
+              Clinical healthcare, prosthetic and orthotic technology,
+              biomechanics, rehabilitation, and patient-centered
+              device fabrication.
+            </p>
+
+          </div>
+
+
+          <!-- GUELPH-HUMBER -->
+
+          <div class="details-container">
+
+            <img
+              src="./assets/education.png"
+              alt="Education"
+              class="icon"
+            />
+
+            <h2 class="experience-sub-title">
+              University of Guelph-Humber
+            </h2>
+
+            <h3>Bachelor of Science – Kinesiology</h3>
+
+            <br />
+
+            <p>September 2016 – June 2021</p>
+
+            <p><b>Overall Average: 87%</b></p>
+
+            <p>Dean's Honour List</p>
+
+            <br />
+
+            <p>
+              Human movement, biomechanics, research methods,
+              exercise physiology, and statistical analysis.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <br /><br />
+
+
+    <!-- ==================== CONTACT ==================== -->
+
+    <section id="contact" style="height: auto; min-height: fit-content;">
+
       <p class="section__text__p1">Get In Touch</p>
-      <h1 class="title">Contact Me</h1>
+
+      <h1 class="title">Let's Connect.</h1>
+
       <div class="contact-info-upper-container">
+
+
+        <!-- EMAIL -->
+
         <div class="contact-info-container">
+
           <img
             src="./assets/email.png"
             alt="Email"
             class="icon contact-icon email-icon"
           />
+
           <p>
-            <a href="mailto:eden.tesfai22@gmail.com">eden.tesfai22@gmail.com</a>
+            <a href="mailto:eden.tesfai22@gmail.com">
+              eden.tesfai22@gmail.com
+            </a>
           </p>
+
         </div>
+
+
+        <!-- LINKEDIN -->
+
         <div class="contact-info-container">
+
           <img
             src="./assets/linkedin.png"
             alt="LinkedIn"
             class="icon contact-icon"
           />
-          <p><a href="https://linkedin.com/in/eden-t-56b8a2334">LinkedIn</a></p>
+
+          <p>
+            <a
+              href="https://linkedin.com/in/eden-t-56b8a2334"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+            </a>
+          </p>
+
         </div>
+
+
+        <!-- GITHUB -->
+
+        <div class="contact-info-container">
+
+          <img
+            src="./assets/github.png"
+            alt="GitHub"
+            class="icon contact-icon"
+          />
+
+          <p>
+            <a
+              href="https://github.com/etesfa01"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>
+          </p>
+
+        </div>
+
       </div>
+
       <p class="center-text">
-        Let’s connect - whether you’re interested in data analytics, AI
-        applications, or collaborative research.
+        I'm currently exploring opportunities in data analytics,
+        business intelligence, automation, systems analysis,
+        and technology development.
       </p>
+
+      <br />
+
+      <p class="center-text">
+        Whether you'd like to discuss a career opportunity,
+        collaborate on a project, or exchange ideas about
+        data and technology, I'd love to hear from you.
+      </p>
+
+      <br />
+
+      <p class="center-text">
+        Based in Toronto, Ontario, Canada.
+      </p>
+
     </section>
 
-    <!-- FOOTER -->
+    <br /><br />
+
+
+    <!-- ==================== FOOTER ==================== -->
+
     <footer>
+
       <nav>
+
         <div class="nav-links-container">
+
           <ul class="nav-links">
+
             <li><a href="#about">About</a></li>
+
             <li><a href="#experience">Experience</a></li>
+
+            <li><a href="#skills">Skills</a></li>
+
             <li><a href="#projects">Projects</a></li>
+
+            <li><a href="#education">Education</a></li>
+
             <li><a href="#contact">Contact</a></li>
+
           </ul>
+
         </div>
+
       </nav>
-      <p>Copyright © 2025 Eden Tesfai. All Rights Reserved.</p>
+
+      <p>
+        Copyright &copy; <span id="current-year"></span>
+        Eden Tesfai. All Rights Reserved.
+      </p>
+
     </footer>
 
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+
     <script src="script.js"></script>
+
+    <script>
+      document.getElementById("current-year").textContent =
+        new Date().getFullYear();
+    </script>
+
   </body>
 </html>
